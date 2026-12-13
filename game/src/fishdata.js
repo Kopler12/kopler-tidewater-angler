@@ -2,6 +2,7 @@
 // Every species carries its own palette, size, value, habitat and fight profile,
 // so the collection log, the shop and the reel minigame all read from one table.
 
+// Bobot undian menyusut tajam tiap naik tingkat, jadi tangkapan bintang lima memang langka.
 export const RARITIES = [
   { id: 'common',    label: 'Common',    color: '#b8c4ce', stars: 1, weight: 100 },
   { id: 'uncommon',  label: 'Uncommon',  color: '#7fd08a', stars: 2, weight: 46 },
